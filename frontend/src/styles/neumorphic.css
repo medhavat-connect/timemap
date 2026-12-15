@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --color-neutral-light: #F4F6FA;
+  --color-primary: #1B3863;
+  --color-neutral-dark: #0B132B;
+  --color-supporting: #4A3AFF;
+  --color-accent: #00D2FF;
+
+  --status-approved-bg: #DCFCE7;
+  --status-approved-text: #166534;
+  --status-pending-bg: #FEF3C7;
+  --status-pending-text: #92400E;
+  --status-rejected-bg: #FEE2E2;
+  --status-rejected-text: #991B1B;
+  --status-adjustment-bg: #EDE9FE;
+  --status-adjustment-text: #4A3AFF;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-neutral-light);
+    color: var(--color-neutral-dark);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0B132B;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B132B;
+  }
+
+  :focus-visible {
+    outline: 2px solid #00D2FF;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums-metric {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-muted-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(11, 19, 43, 0.60);
+}
+
+/* Raised Card (neu-card) */
+.neu-card {
+  background: #F4F6FA;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: -6px -6px 14px #FFFFFF, 6px 6px 16px rgba(27, 56, 99, 0.10);
+}
+
+/* Extruded Button (neu-btn) */
+.neu-btn {
+  background: #F4F6FA;
+  color: #0B132B;
+  border-radius: 12px;
+  border: 1px solid rgba(27, 56, 99, 0.12);
+  box-shadow: -4px -4px 10px #FFFFFF, 4px 4px 10px rgba(27, 56, 99, 0.12);
+  transition: all 0.18s ease;
+  cursor: pointer;
+}
+
+.neu-btn:hover:not(:disabled) {
+  box-shadow: -2px -2px 6px #FFFFFF, 2px 2px 8px rgba(27, 56, 99, 0.16);
+  transform: translateY(-1px);
+}
+
+.neu-btn:active:not(:disabled) {
+  box-shadow: inset 3px 3px 6px rgba(27, 56, 99, 0.12), inset -3px -3px 6px #FFFFFF;
+  transform: translateY(0);
+}
+
+.neu-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Primary Brand Button (neu-btn-primary) */
+.neu-btn-primary {
+  background: linear-gradient(135deg, #1B3863 0%, #274C82 100%);
+  color: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid rgba(27, 56, 99, 0.2);
+  box-shadow: -3px -3px 8px rgba(255, 255, 255, 0.7), 4px 4px 12px rgba(27, 56, 99, 0.28);
+  transition: all 0.18s ease;
+  cursor: pointer;
+}
+
+.neu-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.neu-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: inset 2px 2px 6px rgba(11, 19, 43, 0.35);
+}
+
+.neu-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Pressed / Inset Input & Active Toggle (neu-inset) */
+.neu-inset {
+  background: #EEF1F7;
+  color: #0B132B;
+  border-radius: 10px;
+  border: 1px solid rgba(27, 56, 99, 0.12);
+  box-shadow: inset 3px 3px 6px rgba(27, 56, 99, 0.12), inset -3px -3px 6px #FFFFFF;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.neu-inset:focus {
+  outline: 2px solid #00D2FF;
+  outline-offset: 1px;
+  border-color: #00D2FF;
+}
+
+.neu-pill-active {
+  background: #1B3863;
+  color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(27, 56, 99, 0.22);
+}
+
+.neu-progress-track {
+  background: #EEF1F7;
+  border-radius: 9999px;
+  box-shadow: inset 2px 2px 5px rgba(27, 56, 99, 0.14), inset -2px -2px 5px #FFFFFF;
+}
